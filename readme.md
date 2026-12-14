@@ -134,7 +134,3 @@ I've successfully tested the script against synthetic files covering:
 - PCM audio extraction.
 - Text extraction.
 - Embedded JPEG, PNG, GIF and BMP recovery.
-
-**I haven't yet tested it against an authentic Director movie.** Consider this a functional first iteration rather than a mature universal extractor.
-
-If you upload one or two of the actual `.DIR` files you're interested in, I can test the extractor against them, identify their Director version and resource types, and refine the script accordingly. That would be particularly worthwhile if you're looking to recover artwork from old multimedia CD-ROMs or games.
