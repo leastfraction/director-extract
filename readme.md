@@ -76,29 +76,29 @@ Each Director file gets its own extraction folder, organized approximately as fo
 
 &#x20;**example.dir_extracted/**
 
-**images/**
+   **images/**
 
-PNG, JPEG, GIF, BMP
+      PNG, JPEG, GIF, BMP
 
-**audio/**
+   **audio/**
 
-Converted WAV files
+      Converted WAV files
 
-**media/**
+   **media/**
 
-Embedded audio, video and Flash
+      Embedded audio, video and Flash
 
-**text/**
+   **text/**
 
-Recovered text cast members
+      Recovered text cast members
 
-**palettes/**
+   **palettes/**
 
-GIMP-compatible colour palettes
+      GIMP-compatible colour palettes
 
-**raw/**
+   **raw/**
 
-Original binary resources
+      Original binary resources
 
 **manifest.json**
 
