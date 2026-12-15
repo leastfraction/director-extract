@@ -1,4 +1,4 @@
-A standalone Python utility for extracting media from old Macromedia Director files. It runs locally on Windows, macOS and Linux, without requiring Director itself.
+A standalone and open-source Python utility for extracting media from old Macromedia Director files. It runs locally on Windows, macOS and Linux, without requiring Director itself.
 
 The script understands Director's resource container and cast-member structure, rather than merely scanning files for familiar image signatures. This matters because Director frequently stored imported artwork in its proprietary `BITD` bitmap format.&#x20;
 
