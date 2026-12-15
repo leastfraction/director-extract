@@ -120,7 +120,7 @@ Director's file format changed considerably over its lifetime. I've primarily ta
 | `.CCT`    | Shockwave cast library  | Limited         |
 | `.MMM`    | Early Director movie    | Not implemented |
 
-Compressed Shockwave containers may need to be converted first using [ProjectorRays](https://github.com/ProjectorRays/ProjectorRays?utm_source=chatgpt.com), an open-source Director decompiler.&#x20;
+Compressed Shockwave containers may need to be converted first using [ProjectorRays](https://github.com/ProjectorRays/ProjectorRays), an open-source Director decompiler.&#x20;
 
 Other limitations include externally linked media, proprietary audio codecs, QuickTime reconstruction, palette changes during playback, and transparency produced by Director's compositing modes rather than stored in the bitmap itself.
 
